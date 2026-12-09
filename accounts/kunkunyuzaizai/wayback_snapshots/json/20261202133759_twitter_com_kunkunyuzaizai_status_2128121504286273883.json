@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2127775362142908418",
+    "created_at": "2026-12-02T13:37:59.000Z",
+    "display_text_range": [
+      7,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T14:37:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128121504286273883"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2074188988391522304",
+          "start": 0,
+          "username": "qrdpo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128121504286273883",
+    "in_reply_to_user_id": "2074188988391522304",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127775362142908418",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qrdpo 😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2127775362142908418",
+        "created_at": "2026-12-02T13:37:59.000Z",
+        "display_text_range": [
+          7,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T14:37:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128121504286273883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2074188988391522304",
+              "start": 0,
+              "username": "qrdpo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128121504286273883",
+        "in_reply_to_user_id": "2074188988391522304",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127775362142908418",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qrdpo 😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074188988391522304",
+        "conversation_id": "2127775362142908418",
+        "created_at": "2026-12-01T14:42:33.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:42:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127775362142908418"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127775362142908418",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 346,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你们对象都是在哪里买的呀？我微信现在有9.9可以买到不？我真的不想再一个人了呀\n就是你如果做我对象的话，有以下好处好吧。\n我会经常发消息关心你，好吧\n我可以给你转0.52，让你在朋友圈炫耀\n打游戏自动解锁一个小跟班呀\n你可以实现小时候想当老师的愿望了，因为我笨笨的，你可以像老师一样教我东西啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128121504286273883",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 3060,
+          "like_count": 55315,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 3634
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T17:52:18.000Z",
+        "description": "混吃等死，希望世界和平，或者世界毀滅",
+        "id": "2074188988391522304",
+        "is_identity_verified": false,
+        "location": "school",
+        "most_recent_tweet_id": "2128121261729427838",
+        "name": "憂鬱なクラゲ",
+        "pinned_tweet_id": "2125182634976477635",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074188988391522304/1794851186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122401297676849152/cRdmx9TE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 1299,
+          "like_count": 46518,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 5049
+        },
+        "url": "",
+        "username": "qrdpo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

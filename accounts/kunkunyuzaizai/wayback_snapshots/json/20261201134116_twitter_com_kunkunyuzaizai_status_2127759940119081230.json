@@ -1,0 +1,405 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2127393919227093061",
+    "created_at": "2026-12-01T13:41:16.000Z",
+    "display_text_range": [
+      49,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T14:41:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127759940119081230"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2036783582707101696",
+          "start": 0,
+          "username": "XHHJM_114514"
+        },
+        {
+          "end": 23,
+          "id": "2120509008029310976",
+          "start": 14,
+          "username": "bghtmqwq"
+        },
+        {
+          "end": 33,
+          "id": "1955666389785866240",
+          "start": 24,
+          "username": "L3L34614"
+        },
+        {
+          "end": 48,
+          "id": "2110026710116950016",
+          "start": 34,
+          "username": "Emovooooo9178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127759940119081230",
+    "in_reply_to_user_id": "2036783582707101696",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127758857082462555",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XHHJM_114514 @bghtmqwq @L3L34614 @Emovooooo9178 啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2127393919227093061",
+        "created_at": "2026-12-01T13:41:16.000Z",
+        "display_text_range": [
+          49,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T14:41:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127759940119081230"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2036783582707101696",
+              "start": 0,
+              "username": "XHHJM_114514"
+            },
+            {
+              "end": 23,
+              "id": "2120509008029310976",
+              "start": 14,
+              "username": "bghtmqwq"
+            },
+            {
+              "end": 33,
+              "id": "1955666389785866240",
+              "start": 24,
+              "username": "L3L34614"
+            },
+            {
+              "end": 48,
+              "id": "2110026710116950016",
+              "start": 34,
+              "username": "Emovooooo9178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127759940119081230",
+        "in_reply_to_user_id": "2036783582707101696",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127758857082462555",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XHHJM_114514 @bghtmqwq @L3L34614 @Emovooooo9178 啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2036783582707101696",
+        "conversation_id": "2127393919227093061",
+        "created_at": "2026-12-01T13:36:58.000Z",
+        "display_text_range": [
+          51,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T14:36:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127758857082462555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1779063322500874240",
+              "start": 0,
+              "username": "kunkunyuzaizai"
+            },
+            {
+              "end": 25,
+              "id": "2120509008029310976",
+              "start": 16,
+              "username": "bghtmqwq"
+            },
+            {
+              "end": 35,
+              "id": "1955666389785866240",
+              "start": 26,
+              "username": "L3L34614"
+            },
+            {
+              "end": 50,
+              "id": "2110026710116950016",
+              "start": 36,
+              "username": "Emovooooo9178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127758857082462555",
+        "in_reply_to_user_id": "1779063322500874240",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127755184227152194",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kunkunyuzaizai @bghtmqwq @L3L34614 @Emovooooo9178 咪咪"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127759940119081230",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 949,
+          "following_count": 3062,
+          "like_count": 55246,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 3624
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-25T12:33:53.000Z",
+        "description": "哈基，哈基，哈基辉",
+        "id": "2036783582707101696",
+        "is_identity_verified": false,
+        "location": "太阳系-内太阳系-坤舆太阴行星系统-太阴星-广寒宫",
+        "most_recent_tweet_id": "2127759050444005526",
+        "name": "星辉哈基米喵🐱😸",
+        "pinned_tweet_id": "2103792446421307717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2036783582707101696/1777108258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802944953978881/OD5QXSiE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 140,
+          "like_count": 11590,
+          "listed_count": 0,
+          "media_count": 279,
+          "tweet_count": 1592
+        },
+        "url": "",
+        "username": "XHHJM_114514",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 /  🍰**.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名 / @chicosiaasgard",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 119,
+                "username": "chicosiaasgard"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127756629072564244",
+        "name": "冰棍好烫喵qwq🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2122702352524390671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120509008029310976/1794749329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1919,
+          "following_count": 179,
+          "like_count": 4481,
+          "listed_count": 4,
+          "media_count": 156,
+          "tweet_count": 1841
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-13T16:23:36.000Z",
+        "description": "",
+        "id": "1955666389785866240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127713563167055984",
+        "name": "L3WIS",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955666735874629633/Z7oOHq47_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 435,
+          "like_count": 58328,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 6799
+        },
+        "url": "",
+        "username": "L3L34614",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "前江苏省c语言青少年组第二｜全球机器人编程赛一等奖｜168.65kg｜现养老退休ing｜hrt：2022 09.02｜学会独立理性思考，方可站稳阵脚｜永不翻车",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/transsubmit1",
+                "end": 23,
+                "expanded_url": "https://t.me/transsubmit1",
+                "start": 0,
+                "url": "https://t.co/bkD2tqcuoz"
+              }
+            ]
+          }
+        },
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "location": "tg投稿频道",
+        "most_recent_tweet_id": "2127756522356986151",
+        "name": "Emo🍼🥛喵_（五星评论家",
+        "pinned_tweet_id": "2127726430096437758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1796045504",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111394840575619072/aWMhdyOK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1052,
+          "following_count": 626,
+          "like_count": 23,
+          "listed_count": 3,
+          "media_count": 88,
+          "tweet_count": 811
+        },
+        "url": "https://t.co/bkD2tqcuoz",
+        "username": "Emovooooo9178",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2115498901151318371",
+    "created_at": "2026-10-28T20:07:11.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T21:07:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115535874486419708"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1806571871883984896",
+          "start": 0,
+          "username": "wangsiyi0129"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115535874486419708",
+    "in_reply_to_user_id": "1806571871883984896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115498901151318371",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wangsiyi0129 这男的声音好难听"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 49168,
+        "height": 568,
+        "media_key": "13_2115498784818069504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115498784818069504/img/pswXr3mSvCqKKT26.jpg",
+        "public_metrics": {
+          "view_count": 2457
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115498784818069504/vid/avc1/320x568/pZKwLyBaCljpTKgI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115498784818069504/pl/1rZXm0SvqwfNpB-t.m3u8"
+          }
+        ],
+        "width": 320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2115498901151318371",
+        "created_at": "2026-10-28T20:07:11.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T21:07:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115535874486419708"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1806571871883984896",
+              "start": 0,
+              "username": "wangsiyi0129"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115535874486419708",
+        "in_reply_to_user_id": "1806571871883984896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115498901151318371",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wangsiyi0129 这男的声音好难听"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115498784818069504"
+          ]
+        },
+        "author_id": "1806571871883984896",
+        "conversation_id": "2115498901151318371",
+        "created_at": "2026-10-28T17:40:16.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:40:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115498901151318371"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2SDQKag5z7",
+              "end": 36,
+              "expanded_url": "https://x.com/wangsiyi0129/status/2115498901151318371/video/1",
+              "media_key": "13_2115498784818069504",
+              "start": 13,
+              "url": "https://t.co/2SDQKag5z7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115498901151318371",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115498784818069504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 4679,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "背着男朋友和前男友出来做 https://t.co/2SDQKag5z7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115535874486419708",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2089601247896805680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 949,
+          "following_count": 3068,
+          "like_count": 52706,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 3475
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-28T06:14:43.000Z",
+        "description": "",
+        "id": "1806571871883984896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115498901151318371",
+        "name": "金鱼鱼🐟",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1806571871883984896/1722132806",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115498987822428160/0Pi61rBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 45,
+          "like_count": 197,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 17
+        },
+        "url": "",
+        "username": "wangsiyi0129",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

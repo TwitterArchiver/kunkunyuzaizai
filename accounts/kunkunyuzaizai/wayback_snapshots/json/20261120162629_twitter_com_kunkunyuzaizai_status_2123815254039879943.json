@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2121911132642488440",
+    "created_at": "2026-11-20T16:26:29.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T17:26:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123815254039879943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2110231109468618752",
+          "start": 0,
+          "username": "LoneGuitarHero"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123815254039879943",
+    "in_reply_to_user_id": "2110231109468618752",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121911132642488440",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LoneGuitarHero RIP"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23682,
+        "height": 1080,
+        "media_key": "13_2121911094033932289",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121911094033932289/img/y19kPneDz_egKLBB.jpg",
+        "public_metrics": {
+          "view_count": 84261
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121911094033932289/vid/avc1/1080x1080/aJBFXlU7XTBzBefG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121911094033932289/pl/OB4rGSYKAX96x_Pk.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121911094033932289/vid/avc1/540x540/cXp4TA41xMlRQx_W.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121911094033932289/vid/avc1/720x720/loTg-esstdoC7NAG.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121911094033932289/vid/avc1/320x320/6j9gZ3QwvrppJ6UL.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2121911093996191744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKK5cqagAAbn3o.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121911094054891520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKK5c4aMAA_GXh.jpg",
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121911093983592448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKK5cnaQAA1nRn.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2121911132642488440",
+        "created_at": "2026-11-20T16:26:29.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T17:26:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123815254039879943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2110231109468618752",
+              "start": 0,
+              "username": "LoneGuitarHero"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123815254039879943",
+        "in_reply_to_user_id": "2110231109468618752",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121911132642488440",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LoneGuitarHero RIP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121911094033932289",
+            "3_2121911093996191744",
+            "3_2121911094054891520",
+            "3_2121911093983592448"
+          ]
+        },
+        "author_id": "2110231109468618752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121911132642488440",
+        "created_at": "2026-11-15T10:20:11.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T11:20:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121911132642488440"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Q8XpBXX5ms",
+              "end": 163,
+              "expanded_url": "https://x.com/LoneGuitarHero/status/2121911132642488440/video/1",
+              "media_key": "13_2121911094033932289",
+              "start": 140,
+              "url": "https://t.co/Q8XpBXX5ms"
+            },
+            {
+              "display_url": "pic.x.com/Q8XpBXX5ms",
+              "end": 163,
+              "expanded_url": "https://x.com/LoneGuitarHero/status/2121911132642488440/photo/2",
+              "media_key": "3_2121911093996191744",
+              "start": 140,
+              "url": "https://t.co/Q8XpBXX5ms"
+            },
+            {
+              "display_url": "pic.x.com/Q8XpBXX5ms",
+              "end": 163,
+              "expanded_url": "https://x.com/LoneGuitarHero/status/2121911132642488440/photo/3",
+              "media_key": "3_2121911094054891520",
+              "start": 140,
+              "url": "https://t.co/Q8XpBXX5ms"
+            },
+            {
+              "display_url": "pic.x.com/Q8XpBXX5ms",
+              "end": 163,
+              "expanded_url": "https://x.com/LoneGuitarHero/status/2121911132642488440/photo/4",
+              "media_key": "3_2121911093983592448",
+              "start": 140,
+              "url": "https://t.co/Q8XpBXX5ms"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121911132642488440",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121911094033932289"
+          },
+          {
+            "media_key": "3_2121911093996191744"
+          },
+          {
+            "media_key": "3_2121911094054891520"
+          },
+          {
+            "media_key": "3_2121911093983592448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我和我女朋友四年级认识的\n算是青梅竹马\n我们是初二双向奔赴的\n但是一直不知道对方怎么想的\n我成绩很好 初二一直陪着她学习\n但是我们都有潜在的心理疾病\n我知道她为什么被逼到了这一步\n所以我想弄死那个女生\n她是初三上册就出了问题\n休学了\n可我当时只顾着学习 所以没怎么和她有什么交集\n可我初三下也出了问题\n但没有休学\n我们也只是偶尔聊聊\n高一我没上多久 九月十号我农历生日的时候\n我们俩互相坦白了\n她说好不会离开我的\n但是她当时在住院\n所以只能算是网恋\n一个月后\n她出院了\n我就陪着她 到这玩到那玩 给她提供情绪价值 还有陪伴与爱情\n这两个月虽然短 但是仿佛犹如普通情侣的一年两年之久\n她根本没好\n我的病症也在不断加重\n但是她和我出去玩的时候一直都很开心 这个是真的 叔叔阿姨也是这么说的 只要我陪她出去玩了 回到家她一定有说不完的话 我陪她看电影 散步 腻歪 偷喝奶茶和啤酒\n我也不知道怎么形容这两个月的感情 对她来说 这是她人生中最幸福的两个月\n真的很美好\n也不算热恋期\n我们俩属于互相隐瞒 她不说自己的负面情绪 我从来不提我的痛苦\n我也问她 尝试去更加了解她\n进展也比普通情侣快\n感情也更稳定\n11.10  那天我买了摇滚乐队的演唱会\n我带她从早上玩到晚上 看电影 吃火锅和寿司 互相坦白心事 一起选衣服 一起逛西湖 晚上的演唱会她真的很开心很开心 是实打实的开心\n我一个人回去的时候很心痛 我也不知道为什么 有些空虚 好像提前预感了什么\n第二天 十一号 我有事情出门了 她好像表达了一些自己的情绪 但我当时也状态不好 回答比较敷衍 \n六点多\n她给我留了一句遗言\n就杳无音信\n我整个人慌了 其实已经想到最坏的结果 给她打电话发消息 联系她妈妈 可是我当时住在西湖 不在钱塘 我没法回去看她 一开始她妈说去找她 后面七点多也完全联系不上了\n我觉得是真的出事了 但是我从来不敢相信 所以自我欺骗\n或许只是陷入痛苦不愿联系我？\n还是又去住院了\n我保持这样的想法度过了一天半\n就在昨天 我回到了钱塘 去她家不断敲门都没用\n我还是自我安慰\n直到八点半\n我一个初中的同校同学 她的小学同学告诉我她跳楼了\n我其实听到这个消息也是一愣一愣的\n也没有直接崩溃\n一个人回到房间就一直盯着消息\n然后想着她从高楼跳下去的时候 我彻底崩溃了\n我哭了\n其实我爸妈四五点就知道了 她爸妈不联系我也是怕我承受不住\n双方家长其实都知道我们在谈恋爱\n晚上我急切的赶到现场\n就看到她的遗体躺在床上\n我真的没法接受前一天还嘻嘻哈哈的她第二天就不在了\n我进去看着她的遗体 忍住不哭 轻轻摸了她的脸\n说实话\n妆化的很美\n看得我想亲她最后一次\n但是我怕把她妆容毁了\n那种感觉好像只是她睡着了\n但脸摸起来已经没有那种感觉了\n我就心里一直念叨\n妮妮 我爱你 我一直都爱你\n当她被放在棺材里的时候 我把我自己的挂件放了进去\n那个时候我全身发软 精神恍惚\n感觉都有走马灯了\n她爸强装镇定在一边\n她妈已经疯了一般要找她女儿\n其实很多人都不理解我为什么这么伤心\n为什么这么爱她\n我不知道\n我只觉得 我已经离不开她了 她成为了我唯一的精神支柱\n没有她我根本活不下去\n我前一天还幻想着 我们一起学习 一起搞乐队 一起出国上大学\n成家生子\n甚至十二月份我们约好了一起去广东和北京\n一月份一起去我们未来要去的日本\n我一直盯着她的遗照\n从十点一直到凌晨四五点\n已经看不清她的脸了\n什么都没吃 一直流泪\n我的精神世界崩塌了\n我那远大的志向都没了\n没了她我走不动了\n我只是在那一边强装镇定一边流出泪水\n她的爸妈一直和我讲\n她离开的时候很幸福\n她很爱我\n甚至离开的时候只给我一个人留了一句遗言\n连她爸妈都没通知\n我就觉得 不是说好要一起的吗\n为什么她提前走了\n五点多 他们开始抬棺材\n到了殡仪馆\n她妈和她奶没去 可能承受不了\n我当时已经把泪哭干了 整个人都麻木了\n就看着他们围着棺材哭\n撕心裂肺\n八点 拿去火化\n我坐在外面 什么也不想说\n我恨她\n为什么不遵守约定\n为什么替我做选择\n我们俩个病人相依为命\n相濡以沫\n她无比的爱我\n我也没法失去她\n可是为什么 有我陪着 她依然选择了离开\n或许病魔折磨的她痛不欲生\n爱我但是无能为力\n我一直自责\n是不是我陪她陪少了\n是不是那天我打视频 打电话就不会这样了\n是不是那天我在钱塘就不会发生这种事了\n都是我的错\n那个时候 她爸把她的头绳给了我\n我好像真的出幻觉了\n我真的疯了\n直到九点 她爸搬着骨灰盒出来\n我又忍不住流泪了\n我好想她\n她那么漂亮的女孩子 现在成了一盒骨灰\n我对不起她\n那个时候我好像已经一夜未眠 一点东西都没吃\n就是一直哭\n哭到自己都脱水了\n九点多 到了宗祠\n我看着那盒骨灰和遗照被封在石头里\n那种感觉真的无法描述\n遗照的她真的很阳光\n但是我见不到她了\n我碰不到她了\n我还是鼓起勇气拜了拜 想和她说悄悄话 眼泪忍不住又掉了下来 很重要的一句是 如果你还记得我 还爱我 那就看着我 好好看着我 等着我 如果你忘记了我 我希望你能找到那片乌托邦 那个属于你的王子\n我就站在那眼神暗淡的看着那个位置\n我真的不知道我还怎么做了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 319,
+          "impression_count": 190073,
+          "like_count": 1711,
+          "quote_count": 13,
+          "reply_count": 373,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "我和我女朋友四年级认识的\n算是青梅竹马\n我们是初二双向奔赴的\n但是一直不知道对方怎么想的\n我成绩很好 初二一直陪着她学习\n但是我们都有潜在的心理疾病\n我知道她为什么被逼到了这一步\n所以我想弄死那个女生\n她是初三上册就出了问题\n休学了\n可我当时只顾着学习 所以没怎么和她有什么交集 https://t.co/Q8XpBXX5ms"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123815254039879943",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 3059,
+          "like_count": 54293,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 3551
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T04:50:20.000Z",
+        "description": "生まれて、すみません。\n小さな町から来た、孤独な高校生ギターヒーロー。\n中国でバンドを組んだ。次は、東京で。",
+        "id": "2110231109468618752",
+        "is_identity_verified": false,
+        "location": "浙江 杭州",
+        "most_recent_tweet_id": "2122522784425558484",
+        "name": "孤独のギターヒーロー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110231109468618752/1791954181",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110234819213029376/z2WaANKU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 6,
+          "like_count": 326,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "LoneGuitarHero",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

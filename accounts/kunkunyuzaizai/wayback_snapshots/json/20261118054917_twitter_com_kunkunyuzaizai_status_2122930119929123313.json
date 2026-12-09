@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2116861605107667207",
+    "created_at": "2026-11-18T05:49:17.000Z",
+    "display_text_range": [
+      8,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T06:49:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122930119929123313"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2015699934838988800",
+          "start": 0,
+          "username": "yqsndh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122930119929123313",
+    "in_reply_to_user_id": "2015699934838988800",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116861605107667207",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yqsndh 这肚子也太大了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 220033,
+        "height": 1280,
+        "media_key": "13_2116861241335652352",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116861241335652352/img/3QHVIuX8Peen0X7l.jpg",
+        "public_metrics": {
+          "view_count": 969989
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116861241335652352/vid/avc1/320x568/rsfTrY5RqBgatpBk.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116861241335652352/vid/avc1/480x852/glV7Hr7SFLT-lEhU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116861241335652352/vid/avc1/720x1280/rZDffOF2B4zd6_xW.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116861241335652352/pl/2wythZGCsJrbPI9M.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2116861605107667207",
+        "created_at": "2026-11-18T05:49:17.000Z",
+        "display_text_range": [
+          8,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T06:49:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122930119929123313"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2015699934838988800",
+              "start": 0,
+              "username": "yqsndh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122930119929123313",
+        "in_reply_to_user_id": "2015699934838988800",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116861605107667207",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yqsndh 这肚子也太大了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116861241335652352"
+          ]
+        },
+        "author_id": "2015699934838988800",
+        "conversation_id": "2116861605107667207",
+        "created_at": "2026-11-01T11:55:10.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:55:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116861605107667207"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "福利姬"
+            },
+            {
+              "end": 8,
+              "start": 5,
+              "tag": "双飞"
+            },
+            {
+              "end": 14,
+              "start": 9,
+              "tag": "vlog"
+            }
+          ],
+          "urls": [
+            {
+              "description": "You are invited to a group chat on Telegram. Click to",
+              "display_url": "t.me/+7aaaiW93nMsyZ…",
+              "end": 47,
+              "expanded_url": "https://t.me/+7aaaiW93nMsyZTll",
+              "images": [
+                {
+                  "height": 256,
+                  "url": "https://pbs.twimg.com/news_img/2120649048134930432/UYOPcZ3f?format=png&name=orig",
+                  "width": 256
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2120649048134930432/UYOPcZ3f?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 24,
+              "status": 200,
+              "title": "Join group chat on Telegram",
+              "unwound_url": "https://t.me/+7aaaiW93nMsyZTll",
+              "url": "https://t.co/lNxfnlejPs"
+            },
+            {
+              "display_url": "pic.x.com/p0L61m6qUU",
+              "end": 71,
+              "expanded_url": "https://x.com/yqsndh/status/2116861605107667207/video/1",
+              "media_key": "13_2116861241335652352",
+              "start": 48,
+              "url": "https://t.co/p0L61m6qUU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116861605107667207",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116861241335652352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 17075,
+          "impression_count": 2180730,
+          "like_count": 39433,
+          "quote_count": 6,
+          "reply_count": 125,
+          "retweet_count": 1894
+        },
+        "reply_settings": "everyone",
+        "text": "#福利姬 #双飞 #vlog 更多女生都在群内\nhttps://t.co/lNxfnlejPs https://t.co/p0L61m6qUU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122930119929123313",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 3061,
+          "like_count": 53858,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 3544
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-26T08:16:02.000Z",
+        "description": "福利视频｜新人推荐｜每日精选\n\n投稿以及认证联系 @fq521",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 25,
+                "username": "fq521"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+7aaaiW93nMsyZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+7aaaiW93nMsyZTll",
+                "start": 0,
+                "url": "https://t.co/9kBxsbJdHx"
+              }
+            ]
+          }
+        },
+        "id": "2015699934838988800",
+        "is_identity_verified": false,
+        "location": "10w人交流群 👉",
+        "most_recent_tweet_id": "2122836440296182214",
+        "name": "元气少女",
+        "pinned_tweet_id": "2112446833083715915",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2015699934838988800/1791752180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109387648213389312/3Ye7FRKm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263490,
+          "following_count": 22,
+          "like_count": 93,
+          "listed_count": 230,
+          "media_count": 15,
+          "tweet_count": 154
+        },
+        "url": "https://t.co/9kBxsbJdHx",
+        "username": "yqsndh",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

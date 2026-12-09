@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2054244289476178165",
+    "created_at": "2026-11-04T08:11:18.000Z",
+    "display_text_range": [
+      22,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:11:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117892429047288245"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1839352526287917057",
+          "start": 0,
+          "username": "kafka981"
+        },
+        {
+          "end": 21,
+          "id": "1612457061882945537",
+          "start": 10,
+          "username": "bobibobiaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117892429047288245",
+    "in_reply_to_user_id": "1839352526287917057",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2054600855660470754",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kafka981 @bobibobiaa 我小学就会了😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2054244289476178165",
+        "created_at": "2026-11-04T08:11:18.000Z",
+        "display_text_range": [
+          22,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:11:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117892429047288245"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1839352526287917057",
+              "start": 0,
+              "username": "kafka981"
+            },
+            {
+              "end": 21,
+              "id": "1612457061882945537",
+              "start": 10,
+              "username": "bobibobiaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117892429047288245",
+        "in_reply_to_user_id": "1839352526287917057",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2054600855660470754",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kafka981 @bobibobiaa 我小学就会了😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839352526287917057",
+        "conversation_id": "2054244289476178165",
+        "created_at": "2026-05-13T16:33:11.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-13T17:33:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2054600855660470754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1612457061882945537",
+              "start": 0,
+              "username": "bobibobiaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2054600855660470754",
+        "in_reply_to_user_id": "1612457061882945537",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 242,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2054244289476178165",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bobibobiaa 14岁我还没看过片呢😨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117892429047288245",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 3074,
+          "like_count": 53238,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 3498
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T17:13:21.000Z",
+        "description": "iiii",
+        "id": "1839352526287917057",
+        "is_identity_verified": false,
+        "location": "BeiJing",
+        "most_recent_tweet_id": "2117676416976531719",
+        "name": "kafka",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057828658036011009/ZuRpVMbP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 186,
+          "like_count": 2289,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 115
+        },
+        "url": "",
+        "username": "kafka981",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-09T14:31:51.000Z",
+        "description": "4i＞1i｜S｜🇯🇵phdcandidate｜bigboobism ｜拒男娘 bi 🏳️‍⚧️🏳️‍🌈｜匿名信箱：https://t.co/u02nybneQe",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/bobibobiaa",
+                "end": 80,
+                "expanded_url": "https://ngl.link/bobibobiaa",
+                "start": 57,
+                "url": "https://t.co/u02nybneQe"
+              }
+            ]
+          }
+        },
+        "id": "1612457061882945537",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117820768524636429",
+        "name": "波比波比-",
+        "pinned_tweet_id": "2088317089904030133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1612457061882945537/1746877608",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991736176412409856/HbItMwre_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5413,
+          "following_count": 26,
+          "like_count": 1778,
+          "listed_count": 9,
+          "media_count": 207,
+          "tweet_count": 1311
+        },
+        "url": "",
+        "username": "bobibobiaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

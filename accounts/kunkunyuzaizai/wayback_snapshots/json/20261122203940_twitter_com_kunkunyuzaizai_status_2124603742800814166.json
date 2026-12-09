@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2124199994895061482",
+    "created_at": "2026-11-22T20:39:40.000Z",
+    "display_text_range": [
+      20,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T21:39:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124603742800814166"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1823355234464538624",
+          "start": 0,
+          "username": "Makrd_xx"
+        },
+        {
+          "end": 19,
+          "id": "1276235265422561281",
+          "start": 10,
+          "username": "BMarcury"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124603742800814166",
+    "in_reply_to_user_id": "1823355234464538624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124474735975342481",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Makrd_xx @BMarcury 像小澈那种TS的声音"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2124199994895061482",
+        "created_at": "2026-11-22T20:39:40.000Z",
+        "display_text_range": [
+          20,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T21:39:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124603742800814166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1823355234464538624",
+              "start": 0,
+              "username": "Makrd_xx"
+            },
+            {
+              "end": 19,
+              "id": "1276235265422561281",
+              "start": 10,
+              "username": "BMarcury"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124603742800814166",
+        "in_reply_to_user_id": "1823355234464538624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124474735975342481",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Makrd_xx @BMarcury 像小澈那种TS的声音"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1823355234464538624",
+        "conversation_id": "2124199994895061482",
+        "created_at": "2026-11-22T12:07:02.000Z",
+        "display_text_range": [
+          10,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:07:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124474735975342481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1276235265422561281",
+              "start": 0,
+              "username": "BMarcury"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124474735975342481",
+        "in_reply_to_user_id": "1276235265422561281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 255,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124199994895061482",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BMarcury 这声音给我听痿了都还撸呢😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124603742800814166",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 3070,
+          "like_count": 54952,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 3576
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-13T13:46:08.000Z",
+        "description": "",
+        "id": "1823355234464538624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124582361602076729",
+        "name": "蔡徐坤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1823355234464538624/1727433662",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825111175027175424/XtVEiLyC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 164,
+          "like_count": 1073,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 54
+        },
+        "url": "",
+        "username": "Makrd_xx",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-25T19:26:37.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/feidoudoupeiwa…",
+                "end": 23,
+                "expanded_url": "http://t.me/feidoudoupeiwandian",
+                "start": 0,
+                "url": "https://t.co/raLU77ZJf6"
+              }
+            ]
+          }
+        },
+        "id": "1276235265422561281",
+        "is_identity_verified": false,
+        "location": "线上一对一/文语视原味 联系tg➡️",
+        "most_recent_tweet_id": "2124199994895061482",
+        "name": "不想情绪化",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1276235265422561281/1794924464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122693119108153344/slkfbG4H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 167,
+          "following_count": 72,
+          "like_count": 76,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 18
+        },
+        "url": "https://t.co/raLU77ZJf6",
+        "username": "BMarcury",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

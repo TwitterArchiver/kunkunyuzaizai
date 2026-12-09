@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2119272789656080424",
+    "created_at": "2026-11-08T12:40:04.000Z",
+    "display_text_range": [
+      7,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T13:40:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119409618678124978"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2074188988391522304",
+          "start": 0,
+          "username": "qrdpo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119409618678124978",
+    "in_reply_to_user_id": "2074188988391522304",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119272789656080424",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qrdpo 出来啥意思"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119272767417966593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWkrWoQbYAELih8.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2119272789656080424",
+        "created_at": "2026-11-08T12:40:04.000Z",
+        "display_text_range": [
+          7,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:40:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119409618678124978"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2074188988391522304",
+              "start": 0,
+              "username": "qrdpo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119409618678124978",
+        "in_reply_to_user_id": "2074188988391522304",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119272789656080424",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qrdpo 出来啥意思"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119272767417966593"
+          ]
+        },
+        "author_id": "2074188988391522304",
+        "conversation_id": "2119272789656080424",
+        "created_at": "2026-11-08T03:36:21.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T04:36:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119272789656080424"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Li97M5idP4",
+              "end": 32,
+              "expanded_url": "https://x.com/qrdpo/status/2119272789656080424/photo/1",
+              "media_key": "3_2119272767417966593",
+              "start": 9,
+              "url": "https://t.co/Li97M5idP4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119272789656080424",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119272767417966593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 154,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "早知道就不出来了 https://t.co/Li97M5idP4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119409618678124978",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 3065,
+          "like_count": 53324,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 3513
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T17:52:18.000Z",
+        "description": "混吃等死，希望世界和平，或者世界毀滅",
+        "id": "2074188988391522304",
+        "is_identity_verified": false,
+        "location": "school",
+        "most_recent_tweet_id": "2119409623790940283",
+        "name": "憂鬱なクラゲ",
+        "pinned_tweet_id": "2118721066264862842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074188988391522304/1783361280",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074193475424444416/WJQW1Obt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 642,
+          "like_count": 24492,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 2470
+        },
+        "url": "",
+        "username": "qrdpo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

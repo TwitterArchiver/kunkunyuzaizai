@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2124319329114083442",
+    "created_at": "2026-11-22T20:39:03.000Z",
+    "display_text_range": [
+      23,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T21:39:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124603588802683021"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2115574160126869504",
+          "start": 0,
+          "username": "Jiangzhengf5"
+        },
+        {
+          "end": 22,
+          "id": "2057521013051568128",
+          "start": 14,
+          "username": "tetecnc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124603588802683021",
+    "in_reply_to_user_id": "2115574160126869504",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124535075522134397",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jiangzhengf5 @tetecnc 和平精英"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2124319329114083442",
+        "created_at": "2026-11-22T20:39:03.000Z",
+        "display_text_range": [
+          23,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T21:39:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124603588802683021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2115574160126869504",
+              "start": 0,
+              "username": "Jiangzhengf5"
+            },
+            {
+              "end": 22,
+              "id": "2057521013051568128",
+              "start": 14,
+              "username": "tetecnc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124603588802683021",
+        "in_reply_to_user_id": "2115574160126869504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124535075522134397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jiangzhengf5 @tetecnc 和平精英"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115574160126869504",
+        "conversation_id": "2124319329114083442",
+        "created_at": "2026-11-22T16:06:48.000Z",
+        "display_text_range": [
+          9,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:06:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124535075522134397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2057521013051568128",
+              "start": 0,
+              "username": "tetecnc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124535075522134397",
+        "in_reply_to_user_id": "2057521013051568128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3467,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124319329114083442",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tetecnc 就瓦这游戏出来前哪有那么多性压抑的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124603588802683021",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 3070,
+          "like_count": 54951,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 3575
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T22:40:57.000Z",
+        "description": "吊",
+        "id": "2115574160126869504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124583841889431677",
+        "name": "艾伦",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115574160126869504/1793285827",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116010193985441792/DFZyP-nx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 7,
+          "like_count": 89,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 52
+        },
+        "url": "",
+        "username": "Jiangzhengf5",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-21T17:58:02.000Z",
+        "description": "cnc & bdsm \ntabelinha na dm 💗",
+        "id": "2057521013051568128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124593039977189378",
+        "name": "tete",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057521013051568128/1793135061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115187650072051712/tY-12R6X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 568,
+          "following_count": 5,
+          "like_count": 29,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 45
+        },
+        "url": "",
+        "username": "tetecnc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

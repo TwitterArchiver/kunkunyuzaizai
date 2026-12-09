@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2116708447903465811",
+    "created_at": "2026-11-04T08:05:28.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:05:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117890961548390804"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2018368062601449472",
+          "start": 0,
+          "username": "rimumi33"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117890961548390804",
+    "in_reply_to_user_id": "2018368062601449472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116710576781160795",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rimumi33 这是什么有没有链接"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1864,
+        "media_key": "3_2116710550273224704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWARB9lbcAAGTif.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1998,
+        "media_key": "3_2116710556786929664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWARCV2asAAmb_x.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116710563841822720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWARCwIb0AAb2BA.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2167,
+        "media_key": "3_2116710571202826240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWARDLjb0AAhNLD.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2116708447903465811",
+        "created_at": "2026-11-04T08:05:28.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:05:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117890961548390804"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2018368062601449472",
+              "start": 0,
+              "username": "rimumi33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117890961548390804",
+        "in_reply_to_user_id": "2018368062601449472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116710576781160795",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rimumi33 这是什么有没有链接"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116710550273224704",
+            "3_2116710556786929664",
+            "3_2116710563841822720",
+            "3_2116710571202826240"
+          ]
+        },
+        "author_id": "2018368062601449472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116708447903465811",
+        "created_at": "2026-11-01T01:55:02.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T02:55:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116710576781160795"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hR1HwBOYqC",
+              "end": 169,
+              "expanded_url": "https://x.com/rimumi33/status/2116710576781160795/photo/1",
+              "media_key": "3_2116710550273224704",
+              "start": 146,
+              "url": "https://t.co/hR1HwBOYqC"
+            },
+            {
+              "display_url": "pic.x.com/hR1HwBOYqC",
+              "end": 169,
+              "expanded_url": "https://x.com/rimumi33/status/2116710576781160795/photo/1",
+              "media_key": "3_2116710556786929664",
+              "start": 146,
+              "url": "https://t.co/hR1HwBOYqC"
+            },
+            {
+              "display_url": "pic.x.com/hR1HwBOYqC",
+              "end": 169,
+              "expanded_url": "https://x.com/rimumi33/status/2116710576781160795/photo/1",
+              "media_key": "3_2116710563841822720",
+              "start": 146,
+              "url": "https://t.co/hR1HwBOYqC"
+            },
+            {
+              "display_url": "pic.x.com/hR1HwBOYqC",
+              "end": 169,
+              "expanded_url": "https://x.com/rimumi33/status/2116710576781160795/photo/1",
+              "media_key": "3_2116710571202826240",
+              "start": 146,
+              "url": "https://t.co/hR1HwBOYqC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116710576781160795",
+        "in_reply_to_user_id": "2018368062601449472",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116710550273224704"
+          },
+          {
+            "media_key": "3_2116710556786929664"
+          },
+          {
+            "media_key": "3_2116710563841822720"
+          },
+          {
+            "media_key": "3_2116710571202826240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 430,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116708447903465811",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个帖子下把我XP什么的一块讲了吧，大概就是图里说的，然后我虽然bdsm站中间串两边我还是希望找个M男这样，然后我可能算是重力系，聊得来的话我还是挺容易喜欢上你的而且并不会来的快去得快……我这些年的情感经历已经充分证明这一点，可以拿命担保这点……我希望后任也可以很喜欢我吧\nIP粤北广州附近 https://t.co/hR1HwBOYqC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117890961548390804",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 3074,
+          "like_count": 53238,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 3497
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-02T16:57:14.000Z",
+        "description": "🚪苹果娘娘17Pro MAX 1TB（卜卜色）\n活着好累啊……静静当一个话痨网蛆\n最大属性：女尊男卑  女S \n俺是个温良老实人不要欺负我🥹",
+        "id": "2018368062601449472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117890318695841967",
+        "name": "小海豹（アザラシ）",
+        "pinned_tweet_id": "2104616793948266617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018368062601449472/1791085330",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115068228326260736/j4gmv8ek_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89,
+          "following_count": 164,
+          "like_count": 16182,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 3252
+        },
+        "url": "",
+        "username": "rimumi33",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

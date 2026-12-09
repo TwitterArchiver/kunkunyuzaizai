@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2128010426655076457",
+    "created_at": "2026-12-02T14:02:40.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T15:02:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128127716545507336"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1972097139896684544",
+          "start": 0,
+          "username": "ovo000h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128127716545507336",
+    "in_reply_to_user_id": "1972097139896684544",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128010426655076457",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ovo000h 可是我没钱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2128010426655076457",
+        "created_at": "2026-12-02T14:02:40.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T15:02:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128127716545507336"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1972097139896684544",
+              "start": 0,
+              "username": "ovo000h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128127716545507336",
+        "in_reply_to_user_id": "1972097139896684544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128010426655076457",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ovo000h 可是我没钱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972097139896684544",
+        "conversation_id": "2128010426655076457",
+        "created_at": "2026-12-02T06:16:36.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T07:16:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128010426655076457"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128010426655076457",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 50,
+          "impression_count": 15084,
+          "like_count": 631,
+          "quote_count": 16,
+          "reply_count": 31,
+          "retweet_count": 138
+        },
+        "reply_settings": "everyone",
+        "text": "你可以不自残不痛恨世界吗？\n你可以不乱花钱不暴饮暴食吗？\n你可以不产生诡异想法和行动吗？\n你可以整理一下房间吗？\n你可以不去看那些恶心的视频，不去回忆那些事情吗？\n你可以为明天而活着吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128127716545507336",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 3060,
+          "like_count": 55349,
+          "listed_count": 1,
+          "media_count": 175,
+          "tweet_count": 3635
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-28T00:33:09.000Z",
+        "description": "很文明。除非我先被罵。\n私信找我玩呀。",
+        "id": "1972097139896684544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128010426655076457",
+        "name": "社交孤儿",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113107687928123392/2ZHKUqSE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5124,
+          "following_count": 3,
+          "like_count": 598,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 370
+        },
+        "url": "",
+        "username": "ovo000h",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

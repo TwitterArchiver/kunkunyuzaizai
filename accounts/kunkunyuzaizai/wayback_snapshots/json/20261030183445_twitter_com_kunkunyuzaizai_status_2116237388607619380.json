@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2114173670692208675",
+    "created_at": "2026-10-30T18:34:45.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T19:34:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116237388607619380"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1987907782088200192",
+          "start": 0,
+          "username": "Hwbsbo7lbj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116237388607619380",
+    "in_reply_to_user_id": "1987907782088200192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114173670692208675",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hwbsbo7lbj 好羡慕拉拉😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 46200,
+        "height": 976,
+        "media_key": "13_2114173575649222656",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114173575649222656/img/b5_LM_cVesNIdP_N.jpg",
+        "public_metrics": {
+          "view_count": 9501
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114173575649222656/vid/avc1/320x432/fXOKFPOa-afvPoF9.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114173575649222656/vid/avc1/480x650/XE1MiSoqVw13FX_w.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114173575649222656/vid/avc1/720x976/9sftNB6wgOuYNKrQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114173575649222656/pl/wFvbHtT-zLgm0Uy_.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2114173670692208675",
+        "created_at": "2026-10-30T18:34:45.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T19:34:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116237388607619380"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1987907782088200192",
+              "start": 0,
+              "username": "Hwbsbo7lbj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116237388607619380",
+        "in_reply_to_user_id": "1987907782088200192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114173670692208675",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hwbsbo7lbj 好羡慕拉拉😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114173575649222656"
+          ]
+        },
+        "author_id": "1987907782088200192",
+        "conversation_id": "2114173670692208675",
+        "created_at": "2026-10-25T01:54:17.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T02:54:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114173670692208675"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 19,
+              "tag": "女同"
+            },
+            {
+              "end": 27,
+              "start": 23,
+              "tag": "wlw"
+            },
+            {
+              "end": 32,
+              "start": 28,
+              "tag": "les"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ws7cafYf8I",
+              "end": 56,
+              "expanded_url": "https://x.com/Hwbsbo7lbj/status/2114173670692208675/video/1",
+              "media_key": "13_2114173575649222656",
+              "start": 33,
+              "url": "https://t.co/Ws7cafYf8I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114173670692208675",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114173575649222656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 113,
+          "impression_count": 14757,
+          "like_count": 519,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "见面的第一个晚上就被小狗妹草的要尿了…#女同 #wlw #les https://t.co/Ws7cafYf8I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116237388607619380",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2089601247896805680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 952,
+          "following_count": 3068,
+          "like_count": 53009,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 3488
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-10T15:39:33.000Z",
+        "description": "le 稳定恋爱中\n家有一个小狗妹 互攻\n不定期更新 男的别关注",
+        "id": "1987907782088200192",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2116100864020480444",
+        "name": "Rui_rain",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987907782088200192/1762789273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028869682107912192/vpQ8vHkR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 209,
+          "following_count": 14,
+          "like_count": 153,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 8
+        },
+        "url": "",
+        "username": "Hwbsbo7lbj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2117911467471114475",
+    "created_at": "2026-11-05T12:05:21.000Z",
+    "display_text_range": [
+      11,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:05:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118313719147135212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2115486214434566145",
+          "start": 0,
+          "username": "kiraequal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118313719147135212",
+    "in_reply_to_user_id": "2115486214434566145",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117911467471114475",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kiraequal In China还想要隐私吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2117911467471114475",
+        "created_at": "2026-11-05T12:05:21.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:05:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118313719147135212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2115486214434566145",
+              "start": 0,
+              "username": "kiraequal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118313719147135212",
+        "in_reply_to_user_id": "2115486214434566145",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117911467471114475",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kiraequal In China还想要隐私吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115486214434566145",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "WeChat is a Chinese multi-purpose instant messaging, social media and mobile payment app developed by Tencent.",
+              "id": "1502373339775397892",
+              "name": "WeChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Boy's Love category",
+              "id": "1298785075824230401",
+              "name": "BL"
+            }
+          }
+        ],
+        "conversation_id": "2117911467471114475",
+        "created_at": "2026-11-04T09:26:57.000Z",
+        "display_text_range": [
+          0,
+          178
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T10:26:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117911467471114475"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117911467471114475",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "中国手机如何监控你的一举一动？\n每打一次 QQ、WeChat 语音视频电话，你的手机可能都在静默录屏。\n我对一台未解锁 BL 的小米 13 Pro（HyperOS 3.0）进行了 ADB 动态取证和 DEX 逆向分析，发现系统安全中心内置了一个名为 fraud_detection_data.db 的反诈行为数据库。\n其中 voip_record 表包含：\n  你使用哪个 App 通话\n  通话开始与结束时间\n  通话持续时长\n  是否被标记为涉诈通话\n不仅如此，系统还会毫秒级记录截屏时间，并设计了屏幕共享、电话通信和第三方应用安装等行为记录表。\n\n令人哭笑不得的是，小米工程师再一次展示了极其强劲的英语水平，在数据库中把原本用来记录截图时间的 screenshot 字段错误拼写成了 screenshort_time（多了一个 r）。仅在这一个数据库的转储信息中，我们就捕获到了 669 次高频连续读写操作。\n\n更离谱的来了，我们发现系统预置的 GuardProvider 模块被授予了极高的系统特权，直接绕过了 Android 官方弹窗校验，实现了无感静默录屏与录音，代码中甚至直接出现了 clip.mp4 视频切片及 Base64 编码回传逻辑。\n\n除了音视频监控，还有一个名为 SystemHelper的全天候遥测后门。它拥有特权级硬件读取与后台定位权限，通过系统闹钟定时将自己从后台唤醒，静默收集手机硬件标识（IMEI、IMSI、ICCID）、后台精确 GPS 定位，以及你过去 24 小时内每个 App 的前台精准使用时长，并打包上传至运营商及风控平台。\n\n最让人无法接受的是，这些模块在系统 UI 上全部无法真正关闭。即使你在设置中关掉了所有的“反诈/安全守护”开关，它仅仅是不再给你弹窗提示，底层的监听、入库和上传依旧照常运行。\n\n为了防止用户发现异常，小米工程师还在代码里设计了“机身过热熔断”与“音频通道冲突避让”机制：\n 过热熔断：720p 录屏极其耗电，一旦检测到手机温度升高，立即中断录屏，防止机身发烫引起用户怀疑。\n音频避让：若检测到麦克风正在被通话占用，则主动放弃音频采样，防止通话出现断音或杂音而暴露。\n即便如此小心，它还是在系统日志里露出了马脚：GuardProvider 在息屏状态下曾持续霸占 CPU 达 2 分 33 秒（占用率高达 25.6%），因为后台负载过于沉重，超出了系统阈值，被 Android 电源机制强杀。\n\n此监控体系至少涉及以下系统特权组件：\n  GuardProvider (com.miui.guardprovider)\n  AiGuardService (com.miui.guardprovider.aiguard.AiGuardService)\n  MIUISecurityCenter (com.miui.securitycenter)\n  SecurityCenter Remote (com.miui.securitycenter.remote)\n  SystemHelper (com.mobiletools.systemhelper)\n\n涉及以下数据回传与风控域名：\n├─ flash[.]sec[.]miui[.]com (小米安全中心多媒体/视频回传通道)\n├─ fraud-detection[.]engine[.]miui[.]com (反诈行为特征与哈希上报)\n├─ eps[.]caict[.]ac[.]cn (中国信通院统一反诈接口)\n├─ gateway-papa[.]cloud[.]weizhi[.]com (第三方风控网关)\n└─ dm[.]wo[.]com[.]cn:18080 (中国联通终端管理遥测平台)"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5889,
+          "impression_count": 786115,
+          "like_count": 7682,
+          "quote_count": 114,
+          "reply_count": 384,
+          "retweet_count": 992
+        },
+        "reply_settings": "everyone",
+        "text": "中国手机如何监控你的一举一动？\n每打一次 QQ、WeChat 语音视频电话，你的手机可能都在静默录屏。\n我对一台未解锁 BL 的小米 13 Pro（HyperOS 3.0）进行了 ADB 动态取证和 DEX 逆向分析，发现系统安全中心内置了一个名为 fraud_detection_data.db 的反诈行为数据库。\n其中 voip_record 表包含："
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118313719147135212",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 3066,
+          "like_count": 53383,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 3503
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T16:51:43.000Z",
+        "description": "Kira.",
+        "id": "2115486214434566145",
+        "is_identity_verified": false,
+        "location": "bed",
+        "most_recent_tweet_id": "2118272701009957220",
+        "name": "KiraEqual",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115497925631721472/xHqgzTYs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1132,
+          "following_count": 31,
+          "like_count": 394,
+          "listed_count": 2,
+          "media_count": 9,
+          "tweet_count": 142
+        },
+        "url": "",
+        "username": "kiraequal",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

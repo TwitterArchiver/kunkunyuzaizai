@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2123660044713517565",
+    "created_at": "2026-11-22T18:01:20.000Z",
+    "display_text_range": [
+      22,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T19:01:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124563899089621484"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1947864249029562368",
+          "start": 0,
+          "username": "Starcks_9"
+        },
+        {
+          "end": 21,
+          "id": "2018786457020768257",
+          "start": 11,
+          "username": "kkykorpos"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124563899089621484",
+    "in_reply_to_user_id": "1947864249029562368",
+    "lang": "tl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124531855101960453",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Starcks_9 @kkykorpos hahaha"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2123660044713517565",
+        "created_at": "2026-11-22T18:01:20.000Z",
+        "display_text_range": [
+          22,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T19:01:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124563899089621484"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1947864249029562368",
+              "start": 0,
+              "username": "Starcks_9"
+            },
+            {
+              "end": 21,
+              "id": "2018786457020768257",
+              "start": 11,
+              "username": "kkykorpos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124563899089621484",
+        "in_reply_to_user_id": "1947864249029562368",
+        "lang": "tl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124531855101960453",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Starcks_9 @kkykorpos hahaha"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947864249029562368",
+        "conversation_id": "2123660044713517565",
+        "created_at": "2026-11-22T15:54:00.000Z",
+        "display_text_range": [
+          27,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:54:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124531855101960453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1779063322500874240",
+              "start": 0,
+              "username": "kunkunyuzaizai"
+            },
+            {
+              "end": 26,
+              "id": "2018786457020768257",
+              "start": 16,
+              "username": "kkykorpos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124531855101960453",
+        "in_reply_to_user_id": "1779063322500874240",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124390060355363074",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kunkunyuzaizai @kkykorpos Ah não me diga, Sherlock"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124563899089621484",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2117823537448943987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 3071,
+          "like_count": 54907,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 3570
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-23T03:41:07.000Z",
+        "description": "Ah Sla🐢",
+        "id": "1947864249029562368",
+        "is_identity_verified": false,
+        "location": "casa do caralho, Brasil",
+        "most_recent_tweet_id": "2124548270018142401",
+        "name": "★♫bituca de cigarro🚬♫★",
+        "pinned_tweet_id": "2022892651742175327",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947864249029562368/1771139277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008339053331021824/bTCIqwP3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 27,
+          "like_count": 18219,
+          "listed_count": 0,
+          "media_count": 449,
+          "tweet_count": 4757
+        },
+        "url": "",
+        "username": "Starcks_9",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-03T20:41:15.000Z",
+        "description": "𑁥౿ ⊹ ‧ ₊˚  ͏ ͏ ͏ ͏ℒ ͏  ℐs  ℳine  𝅄  ͏  𝆬  ✧     ͜ı ͜ ͡꒱  ͏  ͏",
+        "id": "2018786457020768257",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124561323048513748",
+        "name": "𝕶ꭤꭚ merda",
+        "pinned_tweet_id": "2121400678757081123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018786457020768257/1794954743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122817535502364673/12M_LTmq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 167,
+          "following_count": 167,
+          "like_count": 15803,
+          "listed_count": 0,
+          "media_count": 272,
+          "tweet_count": 8899
+        },
+        "url": "",
+        "username": "kkykorpos",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

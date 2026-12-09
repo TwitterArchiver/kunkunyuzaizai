@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1779063322500874240",
+    "conversation_id": "2115789139199279184",
+    "created_at": "2026-10-29T22:01:01.000Z",
+    "display_text_range": [
+      14,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T23:01:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115926907502100914"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2068179920258490368",
+          "start": 0,
+          "username": "ApolloReznik"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115926907502100914",
+    "in_reply_to_user_id": "2068179920258490368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115789139199279184",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ApolloReznik 好奇怪啊。我这种性瘾和欲望都这么强烈的人 居然渴望是健康的恋爱关系。性瘾和纯爱能同时存在吗？好矛盾。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1779063322500874240",
+        "conversation_id": "2115789139199279184",
+        "created_at": "2026-10-29T22:01:01.000Z",
+        "display_text_range": [
+          14,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T23:01:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115926907502100914"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2068179920258490368",
+              "start": 0,
+              "username": "ApolloReznik"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115926907502100914",
+        "in_reply_to_user_id": "2068179920258490368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115789139199279184",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ApolloReznik 好奇怪啊。我这种性瘾和欲望都这么强烈的人 居然渴望是健康的恋爱关系。性瘾和纯爱能同时存在吗？好矛盾。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068179920258490368",
+        "conversation_id": "2115789139199279184",
+        "created_at": "2026-10-29T12:53:34.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T13:53:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115789139199279184"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115789139199279184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 10307,
+          "like_count": 115,
+          "quote_count": 6,
+          "reply_count": 29,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "好奇怪啊。我这种性瘾和欲望都这么强烈的人 居然渴望是健康的恋爱关系。性瘾和纯爱能同时存在吗？好矛盾。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-13T08:25:35.000Z",
+        "description": "我是小云\n跨性别\nOD(偶尔) 🚬 MHA属性\n抑郁焦虑\n匿名提问https://t.co/3xGifEiNxg\nTG个人频道https://t.co/RDVqeQbkYf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kunkunyu627",
+                "end": 56,
+                "expanded_url": "https://ngl.link/kunkunyu627",
+                "start": 33,
+                "url": "https://t.co/3xGifEiNxg"
+              },
+              {
+                "display_url": "t.me/kunkunyuzai627",
+                "end": 86,
+                "expanded_url": "https://t.me/kunkunyuzai627",
+                "start": 63,
+                "url": "https://t.co/RDVqeQbkYf"
+              }
+            ]
+          }
+        },
+        "id": "1779063322500874240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115926907502100914",
+        "name": "困困鱼崽仔小云🏳️‍⚧️",
+        "pinned_tweet_id": "2089601247896805680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779063322500874240/1787034765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106830831629316096/IiQmLZHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 3068,
+          "like_count": 52777,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 3479
+        },
+        "url": "",
+        "username": "kunkunyuzaizai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T03:52:35.000Z",
+        "description": "发骚止步于推，养了一只小狗叫快乐",
+        "id": "2068179920258490368",
+        "is_identity_verified": false,
+        "location": "woof woof",
+        "most_recent_tweet_id": "2115808280752898471",
+        "name": "Apollo Reznik",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068179920258490368/1782298762",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069593652658069504/_VRmoFTn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 88,
+          "like_count": 2110,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 89
+        },
+        "url": "",
+        "username": "ApolloReznik",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
